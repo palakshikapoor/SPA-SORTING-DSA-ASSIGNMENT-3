@@ -1,0 +1,55 @@
+----- Correctness Check -----
+Original List: [5, 2, 9, 1, 5, 6]
+Insertion Sort: [1, 2, 5, 5, 6, 9]
+Merge Sort: [1, 2, 5, 5, 6, 9]
+Quick Sort: [1, 2, 5, 5, 6, 9]
+
+----- Timing Results (milliseconds) -----
+
+Size = 1000
+Random Data
+Insertion Sort = 13.036
+Merge Sort     = 1.236
+Quick Sort     = 0.741
+
+Sorted Data
+Insertion Sort = 0.081
+Merge Sort     = 0.983
+Quick Sort     = 0.509
+
+Reverse Data
+Insertion Sort = 26.451
+Merge Sort     = 0.969
+Quick Sort     = 0.528
+
+Size = 5000
+Random Data
+Insertion Sort = 336.569
+Merge Sort     = 6.84
+Quick Sort     = 4.148
+
+Sorted Data
+Insertion Sort = 0.327
+Merge Sort     = 5.413
+Quick Sort     = 2.739
+
+Reverse Data
+Insertion Sort = 683.708
+Merge Sort     = 5.72
+Quick Sort     = 3.039
+
+Size = 10000
+Random Data
+Insertion Sort = 1454.936
+Merge Sort     = 15.773
+Quick Sort     = 8.973
+
+Sorted Data
+Insertion Sort = 0.649
+Merge Sort     = 12.358
+Quick Sort     = 5.918
+
+Reverse Data
+Insertion Sort = 2700.457
+Merge Sort     = 11.712
+Quick Sort     = 5.99
